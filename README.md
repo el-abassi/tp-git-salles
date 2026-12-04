@@ -9,3 +9,4 @@ Fichiers :
 - reservations.txt : exemples de reservations de salles.
 
 Dans ce TP, nous modifions des fichiers texte : aucun langage de programmation n'est necessaire.
+Une réservation peut être annulée par son auteur ou par un gestionnaire.
